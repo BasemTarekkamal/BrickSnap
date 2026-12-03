@@ -5,44 +5,110 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>BrickSnap – Privacy Policy</title>
   <style>
-    body { font-family: -apple-system, sans-serif; max-width: 720px; margin: 40px auto; padding: 0 20px; color: #222; line-height: 1.7; }
-    h1 { font-size: 1.8rem; }
+    body { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif; max-width: 720px; margin: 40px auto; padding: 0 20px; color: #222; line-height: 1.7; background: #fff; }
+    h1 { font-size: 1.8rem; margin-bottom: 0.2rem; }
     h2 { font-size: 1.2rem; margin-top: 2rem; }
     p, li { font-size: 1rem; }
+    table { border-collapse: collapse; width: 100%; margin: 1rem 0; font-size: 0.95rem; }
+    th, td { border: 1px solid #ddd; padding: 8px 10px; text-align: left; vertical-align: top; }
+    th { background: #f6f6f6; }
+    .muted { color: #666; }
   </style>
 </head>
 <body>
   <h1>Privacy Policy for BrickSnap</h1>
-  <p><strong>Last updated: May 14, 2026</strong></p>
+  <p class="muted">Last updated: December 3, 2026</p>
 
-  <p>BrickSnap ("the app") is operated by Basem Tarek. This policy explains how the app handles your information.</p>
+  <p>BrickSnap ("the app") is operated by Basem Tarek. This policy explains what information the app collects, why, who it is shared with, and the choices you have.</p>
 
-  <h2>Information We Collect</h2>
+  <h2>Playing as a guest</h2>
+  <p>You can play without an account by choosing <strong>Play as Guest</strong>. Guests do not give us a name, email address or age. Your progress is kept on your device, and anonymous usage events are collected as described under "Usage analytics" below.</p>
+
+  <h2>Information we collect</h2>
+  <table>
+    <tr><th>What</th><th>When</th><th>Why</th></tr>
+    <tr>
+      <td><strong>Account details:</strong> a display name, and optionally a username, an email address and your age</td>
+      <td>Only if you create an account</td>
+      <td>To sign you in, show your name on leaderboards and your profile, and let you reset your password. A display name is generated for you if you leave it blank.</td>
+    </tr>
+    <tr>
+      <td><strong>Password</strong></td>
+      <td>Only if you create an account</td>
+      <td>To sign you in. It is stored only as a secure hash by our sign-in provider, Supabase Auth. We never see it.</td>
+    </tr>
+    <tr>
+      <td><strong>Scores and builds:</strong> the challenge, your score, the AI feedback and the bricks you placed</td>
+      <td>When you submit a build for scoring while signed in</td>
+      <td>For your score history, saved builds, the leaderboard and build share links.</td>
+    </tr>
+    <tr>
+      <td><strong>Usage analytics:</strong> anonymous gameplay events (see below)</td>
+      <td>While you use the app</td>
+      <td>To understand which challenges are played, where players get stuck and whether the app is working, so we can improve it.</td>
+    </tr>
+    <tr>
+      <td><strong>App activity:</strong> the days you open the app, your platform, app version and language</td>
+      <td>When you open the app while signed in or playing as a guest</td>
+      <td>To count active players, see which app versions are in use and keep the game working.</td>
+    </tr>
+    <tr>
+      <td><strong>Push notification token:</strong> a random device token, with your platform, app version, language and time zone</td>
+      <td>Only if you allow notifications</td>
+      <td>To send you news about new challenges and events. You can turn notifications off at any time in the app (Profile &gt; Settings &gt; Notifications) or in your phone's settings.</td>
+    </tr>
+    <tr>
+      <td><strong>Notification history:</strong> which in-game notifications were sent to you and whether you have read them</td>
+      <td>When we send a notification to a group of players that includes you</td>
+      <td>To show your notifications in the bell on the Challenges screen, even if push notifications are off. The bell shows the last 30 days; the history is deleted with your account.</td>
+    </tr>
+    <tr>
+      <td><strong>Progress on your device:</strong> drafts, builds, scores and settings</td>
+      <td>While you use the app</td>
+      <td>Stored in your device's local storage so the app works offline. This stays on your device.</td>
+    </tr>
+  </table>
+
+  <h2>Usage analytics</h2>
+  <p>We use PostHog, an analytics service hosted in the United States, to record gameplay events such as: the app was opened, a screen was viewed, a challenge was started, a build was submitted and the score it received, the tutorial or intro was skipped, and sign-up or log-in succeeded or failed. Each event includes the app version, the platform (Android, iOS or web) and basic device information such as the operating system and screen size.</p>
   <ul>
-    <li><strong>Usage data:</strong> The app stores your build history and scores locally on your device using your device's storage. This data never leaves your device.</li>
-    <li><strong>AI scoring:</strong> When you submit a build for scoring, a description of your build layout is sent to OpenAI's API to generate a score and feedback. No personally identifiable information is included in these requests.</li>
-    <li><strong>Game Center:</strong> If you use Game Center features, Apple may collect and process data according to Apple's own Privacy Policy.</li>
+    <li>We never send your name, username, email address or age to PostHog.</li>
+    <li>Guests are counted with a random ID stored on the device. Signed-in players are counted with a random internal player ID, not with anything that identifies them by name or email.</li>
+    <li>We do not record your screen, keystrokes or taps, and we have configured PostHog to discard IP addresses.</li>
+    <li>We do not use advertising IDs, show ads, or sell or share data for advertising.</li>
   </ul>
 
-  <h2>Information We Do Not Collect</h2>
-  <p>We do not collect your name, email address, location, device identifiers, or any other personal information. We do not use analytics SDKs or third-party trackers.</p>
-
-  <h2>Data Storage</h2>
-  <p>All game progress and scores are stored locally on your device (localStorage). We do not operate servers that store your personal data.</p>
-
-  <h2>Third-Party Services</h2>
+  <h2>What other people can see</h2>
   <ul>
-    <li><strong>OpenAI:</strong> Used only for AI-generated build scoring. See <a href="https://openai.com/policies/privacy-policy">OpenAI's Privacy Policy</a>.</li>
-    <li><strong>Apple Game Center:</strong> See <a href="https://www.apple.com/legal/privacy/">Apple's Privacy Policy</a>.</li>
+    <li>The <strong>leaderboard</strong> is public inside the app: it shows your display name, the challenge and your score.</li>
+    <li>If you share a build, anyone with the link can see the build, its score and your display name.</li>
+    <li>Your email address, username and age are never shown to other players.</li>
   </ul>
 
-  <h2>Children's Privacy</h2>
-  <p>The app does not knowingly collect personal information from children under 13. If you believe a child has provided personal information, please contact us so we can delete it.</p>
+  <h2>Services we use</h2>
+  <ul>
+    <li><strong>Supabase</strong> stores accounts, scores and builds, and handles sign-in. See the <a href="https://supabase.com/privacy">Supabase Privacy Policy</a>.</li>
+    <li><strong>Anthropic</strong> (Claude) generates AI scores and feedback. Only the layout of your bricks and the challenge are sent. No name, email or account information is included, and Anthropic does not use this data to train its models. See the <a href="https://www.anthropic.com/legal/privacy">Anthropic Privacy Policy</a>.</li>
+    <li><strong>Google Firebase Cloud Messaging</strong> delivers push notifications to your device. It receives your device token and the notification text only. See the <a href="https://firebase.google.com/support/privacy">Firebase Privacy and Security</a> page.</li>
+    <li><strong>PostHog</strong> provides usage analytics as described above. See the <a href="https://posthog.com/privacy">PostHog Privacy Policy</a>.</li>
+  </ul>
 
-  <h2>Changes to This Policy</h2>
-  <p>We may update this policy from time to time. Changes will be posted on this page with an updated date.</p>
+  <h2>Game content downloads</h2>
+  <p>When you open the app, it checks our server (hosted on Supabase) for new levels, fixes and improvements to the game. To do this it sends the app version, the platform (Android or iOS) and a random installation ID generated by the app. This information is used only to deliver the right game content and is not linked to your account.</p>
+
+  <h2>Children</h2>
+  <p>BrickSnap is suitable for all ages. Children can play as a guest, or create an account with just a username and no email address. Age is optional. If you are a parent and believe your child has given us their email address or other personal information, contact us and we will delete it.</p>
+
+  <h2>Keeping and deleting your data</h2>
+  <p>We keep account details, scores and builds until you ask us to delete them. Analytics events are kept for up to one year. To delete your account and the data linked to it, open <strong>Profile &gt; Settings &gt; Delete account</strong> in the app: your account, scores, builds and notification history are deleted immediately. You can also email us from the address on your account (or tell us your username) at the contact address below, and we will delete it within 30 days. Uninstalling the app removes the data stored on your device.</p>
+
+  <h2>Your rights</h2>
+  <p>Depending on where you live, you may have the right to access, correct, export or delete your personal information, or object to how we use it. Contact us to make a request.</p>
+
+  <h2>Changes to this policy</h2>
+  <p>We may update this policy from time to time. Changes will be posted on this page with a new "Last updated" date.</p>
 
   <h2>Contact</h2>
-  <p>If you have questions about this privacy policy, contact us at: <a href="mailto:ai.everyday.kit@gmail.com">ai.everyday.kit@gmail.com</a></p>
+  <p>Questions or requests: <a href="mailto:ai.everyday.kit@gmail.com">ai.everyday.kit@gmail.com</a></p>
 </body>
 </html>
