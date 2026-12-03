@@ -74,7 +74,14 @@
   <ul>
     <li>We never send your name, username, email address or age to PostHog.</li>
     <li>Guests are counted with a random ID stored on the device. Signed-in players are counted with a random internal player ID, not with anything that identifies them by name or email.</li>
-    <li>We do not record your screen, keystrokes or taps, and we have configured PostHog to discard IP addresses.</li>
+    <li>We have configured PostHog to discard IP addresses.</li>
+  </ul>
+  <h2>Session replays</h2>
+  <p>To find bugs and see where the game is confusing, PostHog also records <strong>session replays</strong>: a reconstruction of the app's screens and your taps while you play, plus low-frame-rate snapshots (two per second) of the 3D building board. Replays are used only to improve BrickSnap and are seen only by the BrickSnap team.</p>
+  <ul>
+    <li>Everything you type is masked: replays never contain your password, email address, username, name or age, and email addresses shown on screen are masked too.</li>
+    <li>Replays are not recorded outside the app and do not include your camera, microphone, photos, other apps or notifications.</li>
+    <li>Replays are linked to the same random ID as the analytics events above, never to your name or email address, and are kept for up to 30 days.</li>
     <li>We do not use advertising IDs, show ads, or sell or share data for advertising.</li>
   </ul>
 
